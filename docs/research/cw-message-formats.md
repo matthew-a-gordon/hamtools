@@ -99,7 +99,7 @@ Defaults and examples found in the repo: `crates/rig-tui/src/softkeys.rs` (built
 | `{THEIRCALL} TU 73 DE {MYCALL} EE` (F3), `TU 73 DE {MYCALL} EE` (guide) | Idiomatic per POTA ("TU CA 73 e e"). The Ethics-style alternative is `... 73 DE {MYCALL} SK`. Whether the radio sends "EE" as the two-Es sequence POTA describes (letter gap between) is **UNVERIFIED** here. |
 | `CQ POTA DE {MYCALL}` (config module doc) | Valid per POTA ("CQ POTA K7XYZ"); lacks the callsign repeat and K that POTA's RBN example uses. Fine for a documentation snippet; better as below for a real macro. |
 | `73 TU` (tests/fixtures only) | Not idiomatic order; fine as test data, not for docs. |
-| SK in any default | Valid prosign per ITU and ARRL, but the maintainer (see `.trail/learnings/2026-11-05-never-end-an-example-or-default-matthew.md`) ruled it out of examples. The sources do not require it: POTA ends with `73 e e`. |
+| SK in any default | Valid prosign per ITU and ARRL, but the maintainer ruled it out of examples, because SK also means "silent key" (the operator has died). The sources do not require it: POTA ends with `73 e e`. |
 
 ## 7. Recommended F1-F6 sets
 
